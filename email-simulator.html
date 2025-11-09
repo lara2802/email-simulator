@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>E-Mail-Simulator</title>
+</head>
+<body>
+  <form id="emailForm">
+    <label>Betreff: <input type="text" name="subject"></label><br>
+    <label>An: <input type="email" name="to" value="leitung@personalentwicklung.de"></label><br>
+    <label>Text:<br><textarea name="body"></textarea></label><br>
+    <button type="button" onclick="sendEmail()">Senden</button>
+  </form>
+
+  <script>
+    function sendEmail() {
+      alert('E-Mail wurde gesendet (Simulation)');
+      // Hier könnte ein Redirect zurück zu Unipark stattfinden, z.B.:
+      // window.location.href = 'https://dein-unipark-link.de';
+    }
+  </script>
+</body>
+</html>
